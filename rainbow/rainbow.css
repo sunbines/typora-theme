@@ -1,0 +1,286 @@
+/* Rainbow theme for Typora - wide-screen edition */
+@import url("https://fonts.googleapis.com/css2?family=Source+Code+Pro&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@500&display=swap");
+
+@font-face {
+  font-family: "Source Code Pro Regular";
+  src: url("./rainbow/SourceCodePro-Regular.ttf");
+}
+
+@font-face {
+  font-family: "Noto Sans SC Medium";
+  src: url("./rainbow/NotoSansSC-Medium.otf");
+}
+
+@page {
+  size: A4;
+  margin: 8mm 0;
+}
+
+:root {
+  --h-border-color: rgb(255, 191, 191);
+  --h-bg-color: rgb(255, 232, 232);
+  --table-border-color: rgb(255, 235, 211);
+  --th-bg-color: rgb(255, 243, 228);
+  --tr-bg-color: rgb(255, 249, 242);
+  --tr-hover-bg-color: rgb(254, 255, 230);
+  --code-bg-color: rgb(247, 247, 247);
+  --del-color: rgb(151, 151, 151);
+  --selection-bg-color: rgb(235, 227, 255);
+  --block-shadow: 0.15rem 0.15rem 0.5rem rgb(150, 150, 150);
+  --sans-serif-font: "Noto Sans SC Medium", "Noto Sans SC", sans-serif;
+  --monospace-font: "Source Code Pro Regular", "Source Code Pro", monospace;
+}
+
+html {
+  font-size: 16px;
+}
+
+/*
+ * Typora's default themes commonly constrain #write with a max-width.
+ * Removing that constraint lets the editor use the complete application window
+ * while retaining a modest gutter for comfortable reading and editing.
+ */
+#write {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 2rem 3rem;
+  font-family: var(--sans-serif-font);
+}
+
+#write pre.md-meta-block {
+  padding: 0.6rem;
+  color: rgb(134, 134, 134);
+  background-color: var(--code-bg-color);
+  border-radius: 0.4rem;
+  font-family: var(--monospace-font);
+  font-size: 1rem;
+  text-align: left;
+}
+
+#write h1 {
+  font-size: 2.2rem;
+  text-align: center;
+  text-shadow: 0.15rem 0.15rem 0.3rem rgb(187, 187, 187);
+}
+
+#write h2 {
+  margin: 1.8rem -1.5rem 0;
+  padding: 0 1rem;
+  background-color: var(--h-bg-color);
+  border-left: 0.5rem solid var(--h-border-color);
+  border-radius: 0.4rem;
+  font-size: 1.8rem;
+}
+
+#write h3 {
+  font-size: 1.6rem;
+  text-decoration: underline double var(--h-border-color) 0.15rem;
+}
+
+#write h4 {
+  text-decoration: underline dotted var(--h-border-color) 0.2rem;
+}
+
+#write table {
+  border: 0.25rem solid var(--table-border-color);
+  border-collapse: collapse;
+}
+
+#write table th {
+  background-color: var(--th-bg-color);
+}
+
+#write table th,
+#write table td {
+  padding: 0.5rem;
+  border: 0.13rem dashed var(--table-border-color);
+  text-align: left;
+}
+
+#write table tr:nth-child(even) {
+  background-color: var(--tr-bg-color);
+}
+
+#write table tr:hover {
+  background-color: var(--tr-hover-bg-color);
+}
+
+#write .task-list-item input[type="checkbox"] {
+  width: 0;
+  height: 0;
+}
+
+#write .task-list-item input[type="checkbox"]::before,
+#write input[type="checkbox"]:checked::before {
+  position: relative;
+  top: -0.41rem;
+  left: -0.15rem;
+  display: inline-block;
+  width: 0.8rem;
+  height: 0.8rem;
+  border: 0.08rem solid var(--del-color);
+  border-radius: 50%;
+  content: "";
+  transition: all 0.2s;
+  vertical-align: middle;
+}
+
+#write .task-list-item input[type="checkbox"]:checked::before {
+  padding: 0.12rem;
+  background-clip: content-box;
+  background-color: black;
+}
+
+#write .task-list-item input[type="checkbox"]:checked + p {
+  color: var(--del-color);
+  text-decoration: line-through;
+}
+
+#write input[type="checkbox"]:hover::before {
+  background-color: rgb(228, 228, 228);
+  transition: all 0.2s;
+}
+
+#write blockquote {
+  padding: 0.5rem 1rem 0.6rem;
+  border-left: 0.25rem solid rgb(169, 202, 255);
+  color: rgb(102, 102, 102);
+}
+
+#write blockquote::before {
+  display: block;
+  width: 1.5rem;
+  height: 2rem;
+  content: "";
+  font-size: 1.2rem;
+}
+
+#write hr {
+  height: 0.13rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  border: 0;
+  background-color: rgb(226, 226, 226);
+}
+
+#write p {
+  font-size: 1rem;
+  line-height: 1.6rem;
+}
+
+#write .md-fences,
+#write pre[lang="sequence"],
+#write pre[lang="flow"],
+#write pre[lang="mermaid"] {
+  padding: 0.6rem;
+  border-radius: 0.4rem;
+  background-color: var(--code-bg-color);
+  box-shadow: var(--block-shadow);
+}
+
+#write .md-fences {
+  font-family: var(--monospace-font);
+  font-size: 1rem;
+}
+
+#write .cm-s-inner .CodeMirror-gutters {
+  border: none;
+}
+
+#write .cm-s-inner .CodeMirror-linenumber {
+  color: rgb(212, 212, 212);
+}
+
+#write .cm-s-inner .cm-keyword,
+#write .cm-s-inner .cm-operator,
+#write .cm-s-inner .cm-variable3 {
+  color: rgb(204, 35, 35);
+}
+
+#write .cm-s-inner .cm-number {
+  color: rgb(27, 57, 226);
+}
+
+#write .cm-s-inner .cm-def {
+  color: rgb(146, 50, 255);
+}
+
+#write .cm-s-inner .cm-variable2 {
+  color: rgb(38, 129, 219);
+}
+
+#write .cm-s-inner .cm-comment,
+#write .cm-s-inner .cm-string {
+  color: rgb(18, 129, 18);
+}
+
+#write .cm-s-inner .cm-builtin {
+  color: rgb(218, 135, 12);
+}
+
+#write .cm-tag {
+  color: rgb(139, 10, 10);
+}
+
+#write mjx-container {
+  font-size: 1.1rem;
+}
+
+#write .code-tooltip {
+  margin-top: 0.3rem;
+  border-radius: 0.2rem;
+  box-shadow: 0.1rem 0.1rem 0.2rem rgb(150, 150, 150);
+}
+
+#write .CodeMirror-selected,
+#write .CodeMirror-selectedtext,
+#write .in-text-selection,
+#write ::selection {
+  background-color: var(--selection-bg-color) !important;
+}
+
+#write code {
+  margin-right: 0.25rem;
+  margin-left: 0.25rem;
+  padding: 0.05rem 0.3rem;
+  border-radius: 0.4rem;
+  background-color: var(--code-bg-color);
+  box-shadow: 0.13rem 0.13rem 0.26rem rgb(197, 197, 197);
+  font-family: var(--monospace-font);
+}
+
+#write a {
+  color: rgb(31, 117, 255);
+}
+
+#write a:hover {
+  color: rgb(108, 164, 255);
+}
+
+#write img {
+  display: block;
+  margin: 0 auto;
+  border: 0;
+  border-radius: 5px;
+  box-shadow: var(--block-shadow);
+}
+
+#write mark {
+  background-color: rgb(252, 255, 200);
+}
+
+#write del {
+  color: var(--del-color);
+}
+
+body {
+    --monospace: "Cascadia Mono", "Consolas", monospace;
+}
+
+.md-fences,
+code {
+    font-family: "Cascadia Mono", "Consolas", monospace !important;
+}
