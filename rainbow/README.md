@@ -1,49 +1,39 @@
-# typora-theme-rainbow
+# Rainbow for Typora
 
 English | [简体中文](./README_zh.md)
 
-[Click](https://github.com/thezbm/typora-theme-rainbow) to visit on *Github*.
+A colorful, clean Typora theme with a wide writing canvas and soft rainbow accents.
 
-## About Rainbow
+## Highlights
 
-> A **colorful** and **neat** *Typora* theme.
+- Full-width editing layout with comfortable side padding
+- Bundled Noto Sans SC and Source Code Pro fonts
+- Warm heading, table, link, quote, checklist, and image styles
+- Flat neutral-grey code blocks and subtle inline-code backgrounds
+- White Mermaid diagram canvas for clear text and connectors
+- Smooth checkbox and table-hover interactions
 
-Inspired by themes:
+## Installation
 
-+ [Liquid](https://github.com/Fentaniao/Liquid)
-+ [Maize](https://github.com/BEATREE/typora-maize-theme)
-+ [Pie](https://github.com/kevinzhao2233/typora-theme-pie)
+1. Download this repository or its release archive.
+2. In Typora, open **Preferences → Appearance → Open Theme Folder**.
+3. Copy `rainbow.css` and the `rainbow` folder into Typora's theme folder.
+4. Restart Typora, then choose **Rainbow** from the **Themes** menu.
 
-Issues are very welcome on *GitHub*.
+## Preview
 
-## Donate
+![Rainbow theme preview](./media/pic1.png)
 
-![pic5](./media/pic5.png)
+![Rainbow theme preview](./media/pic2.png)
 
-Every little helps.
+![Rainbow theme preview](./media/pic3.png)
 
-## Features
+![Rainbow theme preview](./media/pic4.png)
 
-+ Well-designed color scheme
-+ Tidy fonts
-+ Blockquotes with the :rainbow: emojis
-+ Image blocks and code blocks with shadow
-+ Links and tables with mouse hover effect
-+ Checkboxes with smooth transition effect
+## Credits
 
-## How to install
+Rainbow was inspired by the [Liquid](https://github.com/Fentaniao/Liquid), [Maize](https://github.com/BEATREE/typora-maize-theme), and [Pie](https://github.com/kevinzhao2233/typora-theme-pie) Typora themes.
 
-1. Download the **Rainbow.zip** from the [Releases](https://github.com/thezbm/typora-theme-rainbow/releases) page and unzip it.
-2. Open Theme Folder in *Typora* from `Preference Panel` → `Appearance` section.
-1. Copy **rainbow.css** and the **rainbow** folder into the newly opened folder.
-2. Restart *Typora*, then select it from `Themes` menu.
+## License
 
-## Thumbnails
-
-![pic1](./media/pic1.png)
-
-![pic2](./media/pic2.png)
-
-![pic3](./media/pic3.png)
-
-![pic4](./media/pic4.png)
+See [LICENSE](./LICENSE).
